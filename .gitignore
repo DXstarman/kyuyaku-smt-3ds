@@ -4,6 +4,8 @@
 /sdcard/
 /roms/*
 !/roms/PUT YOUR ROMS HERE.txt
+/ciatools/*
+!/ciatools/PUT THE CIA TOOLS HERE.txt
 /runtime/*.*
 *.sfc
 *.smc
@@ -12,6 +14,7 @@
 *.sav
 *.st
 *.3dsx
+*.cia
 *.elf
 *.smdh
 *.bin
