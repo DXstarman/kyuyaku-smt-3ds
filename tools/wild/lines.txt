@@ -1,0 +1,484 @@
+# The lines of "Wild Wasteland". One block for each speaker: game, place in the ROM where the message starts, a few letters of its
+# end to be sure, and what it is about. Then the pages. The new pages come after the last one the speaker has.
+# At most 5 lines of 23 letters in game 1, 3 of 24 in game 2. make.pl checks this. A line with only "-" begins a new page.
+# Words before the bar: "once" (once each time the app runs), "gives M" (it goes into the Special items, bits M; once they are there it
+# is gone), "until M" (gone once they are there), "ask" (ends with Yes and No, answered by the parts 1 yes, 2 too poor, 3 no; price in
+# core/wild.inc). "@game part N" is such a part.
+# "show NAME": a picture of tools/wild/art/order.txt while the text is up; "before", "after": in game 1 only before or after the missiles.
+# A block "@game find X,Y map square" is a thing to find instead: its pages come when the player steps on that square of the game's
+# map (hex). A last word "shop" before the bar: the shops' box has one line of 24.
+@1 19605D computer/lately? | Soul Hackers: the Spookies (man with DDS-NET)
+A friend of mine found
+the same file on
+another board.
+-
+It was signed
+"Spookies". Some hacker
+group, I guess.
+@1 195A7F something... | Digital Devil Story: Nakajima and Loki
+It's like that rumor
+about a guy from
+another school who
+tried to summon Loki on
+a PC-88.
+@1 195CED too. Nasty! | SMT if...: Karukozaka High, Tamaki
+My cousin goes to
+Karukozaka High. She's
+afraid to walk home
+now.
+-
+Only her classmate,
+Tamaki Uchida, just
+laughed.
+-
+"If a demon shows up,
+I'll fight it," she
+said.
+@1 19C38F who he was? | Persona 5 and 3: Shujin and Gekkoukan
+My friend at Shujin
+only complains about
+"that weird principal"
+and "transfers from out
+of town".
+-
+And the one at
+Gekkoukan says there's
+a hidden hour after
+midnight.
+@1 19BCDD populace! | Nocturne: Hikawa, Yoyogi Park
+Did you see the
+newspaper headline?
+"Strange tremors near
+Yoyogi Park"!
+-
+And it mentioned a cult
+leader named Hikawa...
+@1 19BBC4 to him? | Digital Devil Saga: Karma Society; SMT NINE
+I read about the Karma
+Society in some shady
+tech magazine.
+-
+It said they do early
+AI experiments.
+-
+...and that someone has
+a prototype of a whole
+virtual world!
+@1 19C5BE square one. | Strange Journey
+And there are weird
+satellite readings over
+Antarctica.
+-
+The memo is classified.
+Forget that I said
+anything.
+@1 19C673 d'etat. | SMT IV: Counter-Demon Force
+He is planning a new
+unit, too: the
+Counter-Demon Force.
+-
+He says Tokyo will
+still need it when
+we're all long gone.
+@1 19D2F8 bombs on it! | SMT Imagine: the shelter
+Someone hands out
+flyers for it already.
+-
+"Homeostasis
+Corporation: early
+underground shelters in
+Shinjuku".
+@1 19D48D here anyway? | Raidou: Gouto
+A black cat sits at the
+door every night. It
+has green eyes.
+-
+I could swear it was
+listening to them.
+# What the two TVs of SMT I show, at home (00,01) and in the Kichijoji mall (03,06): one of parts 10 to 16 at random, until the missiles hit (wildTv in core/wild.inc)
+@1 find 39,0D show karukozaka before | SMT if...: students of Karukozaka High
+Two students are here.
+Their crest says
+"Karukozaka High".
+-
+Girl:
+Our principal is weird
+lately. And now all the
+transfers from out of
+town!
+-
+Boy:
+Hazama is worse. What
+does he do in the gym
+all night?
+@1 find 30,08 show shujin before | Persona 5: students of Shujin Academy
+Two students in black
+blazers are whispering.
+-
+Girl:
+The principal of Shujin
+only cares about our
+good name.
+-
+Boy:
+And that transfer
+student? They say he
+has a criminal record!
+@1 find 3F,0F show gekkoukan before | Persona 3: students of Gekkoukan High
+Two students are on a
+trip. "Gekkoukan High",
+says her bag.
+-
+Boy:
+Do you ever wake up at
+midnight? I swear there
+is one more hour.
+-
+Girl:
+Don't be silly. You
+just need more sleep.
+@1 find 36,0A show cat before | Raidou Kuzunoha: a cat like Gouto
+A black cat sits here.
+It has green eyes.
+-
+It looks you over, as
+if it knew what lies
+ahead of you.
+-
+Cat:
+...Meow.
+@1 find 4F,18 show nine after | SMT NINE: a sleeper of Idea Space
+Behind a blast door is
+a room that the fire
+never reached.
+-
+Someone sits here,
+wired to a machine.
+Asleep for years.
+-
+The screen shows Tokyo
+before the war.
+"Idea Space. Users: 1"
+-
+Below it is one last
+line: "Debugger, the
+Noise is coming. Please
+wake up."
+@1 part 10 | TV, Persona 4: the fog
+The TV shows the
+weather report.
+-
+"...and unusual fog is
+rolling in over rural
+Yasoinaba."
+@1 part 11 | TV, Persona 4: the Midnight Channel
+The TV shows a late
+night talk show.
+-
+"Have you heard of the
+Midnight Channel?"
+-
+"Stare at a dead TV at
+midnight, when it
+rains, and you will see
+your soulmate!"
+@1 part 12 | TV, Devil Survivor: Shibuya
+The TV shows the news.
+-
+"Strange weather
+anomalies and power
+outages were reported
+in Shibuya."
+@1 part 13 | TV, Devil Survivor: the COMP app
+The TV shows the news.
+-
+"There are rumors of a
+COMP app spreading
+among teenagers."
+@1 part 14 | TV, Nocturne: Hikawa
+The TV shows the news.
+-
+"Police are looking for
+a cult leader named
+Hikawa."
+@1 part 15 | TV, Nocturne: Yoyogi Park
+The TV shows the news.
+-
+"Strange tremors were
+felt near Yoyogi Park."
+@1 part 16 | TV, SMT Imagine: the shelter
+The TV shows an ad.
+-
+"Homeostasis
+Corporation: early
+underground shelters in
+Shinjuku!"
+@1 find 05,06 gives 1 before | Devil Summoner: the flyer, Kichijoji
+A flyer lies on the
+ground.
+-
+"Kuzunoha Detective
+Agency. We take the
+strange cases."
+-
+You take the flyer.
+@1 find 3F,08 gives 1 before | Devil Summoner: the flyer, Shinjuku
+A flyer lies on the
+ground.
+-
+"Kuzunoha Detective
+Agency. We take the
+strange cases."
+-
+You take the flyer.
+@1 find 36,0C until 2 ask before | Soul Hackers 2 and Maken X: the poster and the street vendor
+A neon poster glows on
+the wall: "Club
+Cretaceous".
+-
+Shady street vendor:
+Hey, kid! Want to buy a
+sword hilt?
+-
+There's no blade, but
+look at it! It's like
+something from the
+future!
+-
+Only 1,000 yen! Do you
+want it?
+@1 part 1 gives 2 | the hilt is bought
+Heh heh, thank you!
+Don't tell anyone where
+you got it.
+-
+You got the sword hilt.
+You could swear that it
+just said something...
+@1 part 2 | not enough money
+What, you don't have
+the money? Come back
+when you do.
+@1 part 3 | not wanted
+Your loss, kid.
+@1 find 3D,0E before | SMT IV: the shop with the Book of Law
+There is a small shop
+here. It sells rare,
+expensive antique
+jewelry.
+-
+Between the jewels
+stands a mysterious
+book.
+-
+"The Book of Law", says
+the cover.
+@2 48E824 it means? | Persona 5 and 4: Big Bang Burger, Junes, Leblanc
+I found a rusted-out
+sign, too: "Cafe
+Leblanc".
+-
+There was a mascot
+statue, buried deep:
+"Big Bang Burger".
+-
+And the wreckage of a
+"Junes" sign, half sunk
+in toxic sludge!
+@2 45E231 * | SMT IV: Counter-Demon Force
+The best thing we ever
+found was a crate of old
+uniforms.
+-
+"Counter-Demon Force",
+it said. Nobody up there
+knows the name.
+@2 42B96B the east. | SMT IV: samurai and gauntlets
+One day, every hunter
+will wear a gauntlet
+like yours...
+-
+...and a sword, like the
+samurai of old!
+@2 48AAF7 remember | SMT V: the Nahobino
+Deep in the Abyss there
+is a faint mural, too.
+-
+It shows a blue-haired
+god who holds a blade.
+-
+The old text below it
+speaks of the
+"forbidden Knowledge".
+@2 459996 your senses. | Persona 2: Sumaru City
+But that's just a rumor.
+They say there was a
+city once...
+-
+...where rumors used to
+come true: Sumaru City.
+-
+A man in a mask led a
+cult there. So my
+grandpa told me.
+@2 45E5A3 * | Jack Bros.
+There's a tiny hidden
+shrine in the Abyss,
+too.
+-
+The fairies there
+worship a giant orange
+Jack-o'-Lantern!
+-
+Everything in it is red
+and black. It makes my
+eyes hurt!
+@2 45A277 before. | Catherine
+And I have nightmares
+about climbing endless
+stone blocks.
+-
+It began with that faded
+poster in the disco:
+"Stray Sheep".
+@2 48EE0A from though. | Raidou Kuzunoha
+I'm a scholar. I study
+pre-apocalypse
+anomalies.
+-
+There are reports from
+the Taisho era of a
+detective in a cape...
+-
+...riding a flying
+machine over the
+capital!
+-
+Maybe that was him?
+@2 43AD10 took/them! | Majin Tensei
+They only left us some
+old battlefield
+simulations.
+-
+They're labeled
+"Operation Majin".
+@2 4685D8 much fun! | Tokyo Mirage Sessions
+I learned my steps from
+a billboard in the ruins
+of Shibuya.
+-
+It's half-buried and it
+barely works.
+-
+But broken idols still
+flicker on it, for some
+"Fortuna Entertainment".
+@2 429309 on in! gives 16 shop | Metaphor, Etrian Odyssey: the novel in the junk shops
+You find a fantasy novel
+-
+between the old parts.
+-
+It is heavily corroded.
+-
+It describes a world of
+-
+tribes, and a floating
+-
+tournament for the
+-
+throne.
+-
+Another part describes
+-
+a labyrinth inside a
+-
+giant tree.
+-
+You keep the novel.
+@2 find 43,0A gives 3 | Persona 3: the Kirijo relic, Factory
+Something lies here. It
+is a rusted-out visor.
+-
+It must be centuries
+old. It no longer works.
+-
+A discarded blueprint is
+under it: "Kirijo Group.
+Project Anti-Shadow".
+-
+You take both of them.
+@2 find 36,1F gives 12 | Devil Children: the picture book, realm of the fairies
+A worn-out children's
+picture book lies here.
+-
+It shows a boy with a
+Cerberus and a girl with
+a Griffon.
+-
+Next to it is a toy gun.
+"Devil Riser", it says.
+-
+You take both of them.
+@2 find 47,14 show leblanc | Persona 5: the sign of Cafe Leblanc, underworld
+A rusted-out sign lies
+between the stones.
+-
+"Cafe Leblanc". There is
+still a faint smell of
+coffee and curry.
+@2 find 43,17 show burger | Persona 5: the mascot of Big Bang Burger, underworld
+A huge statue is buried
+here up to its neck.
+-
+It's a burger with a
+face! "Big Bang Burger",
+says the ring.
+@2 find 4C,17 show junes | Persona 4: the wreckage of a Junes sign, underworld
+The wreckage of a sign
+is half sunk in toxic
+sludge: "Junes".
+-
+Every day must have been
+great there, once.
+@2 find 26,20 show idols | Tokyo Mirage Sessions: the billboard of Fortuna Entertainment
+The ruins of Shibuya. A
+billboard is half-buried
+in the rubble.
+-
+It barely works. Broken
+idols flicker on it, but
+the song is only noise.
+-
+"Fortuna Entertainment.
+See you on stage!"
+@2 find 23,31 show shrine | Jack Bros.: the shrine in the Abyss
+A tiny hidden shrine.
+Everything in it is red
+and black.
+-
+Fairies kneel before a
+giant orange
+Jack-o'-Lantern!
+-
+Fairies: Great Jack, let
+us get home before the
+time runs out!
+@2 find 77,21 show mural | SMT V: the mural of the Nahobino in the Abyss
+A faint mural covers the
+wall.
+-
+It shows a blue-haired
+god who holds a blade of
+light.
+-
+The text below it is
+nearly gone: "..reclaim
+the forbidden Knowledge"
+@2 find 07,00 show mural | SMT V: the Nahobino on a wall in Valhalla
+Someone has painted a
+blue-haired god on the
+wall.
+-
+Below it is written:
+"He will come when the
+throne stands empty."
