@@ -1,0 +1,18 @@
+# Game-specific facts the recompiler cannot infer.
+tasks    00823D      # 4 banks, 4 data banks, 4 status bytes, 4 entry addresses, 4 stacks
+preserve 0082E9      # yield, entered here through a drawing hook
+preserve 0082ED      # yield: saves the task and resumes it later with the same register widths
+preserve 0082DE      # yield and skip the remaining tasks this frame
+# Scene engine: each step picks a handler from a table that follows the call, then resumes the scene through a pointer.
+inline   08E8A0
+inline   329F49
+inline   32B0CF
+targets  0800C5 088065,088665,08A6B9,08A6D6,08D7E4,08ED78
+targets  3200C5 3290B7,329FBB
+# Status screen: field drawing routines in the position lists at $009F3F.
+targets  009E13 009E20,009E42,009E58,009E6E,009E84,009E9A,009EB0,009EC6,009EF0,009F26
+# Message commands: the English patch keeps their table at $4F9000 and calls them with a pushed address.
+calls    0BFFEE 4F9000 03 03B556
+# Shop, bar and service screens: the step picks a handler from the table given in X.
+targets  1D8D69 1D808B,1D808C,1D8259,1D827B,1D82DE,1D8354,1D83CF,1D83F8,1D8431,1D846C,1D8492,1D84C2,1D855A,1D8597,1D85D9,1D85F1,1D8604,1D8CAE,1D8CE1,1D8CEC,1D8D6D
+targets  1BB2F1 1B982C,1B983F,1B9ABA,1B9B01,1B9B27,1B9B3E,1B9B5B,1B9B8E,1B9BC6,1B9BE1,1B9C71,1B9CA0,1B9CC3,1B9D04,1B9D4A,1B9DF1,1B9E09,1B9E42,1B9E5D,1B9F79,1BA005,1BA11D,1BA201,1BAAA5,1BAC7F,1BACCB,1BAD15,1BADAE,1BADC1,1BB897,1BB898,1BB981,1BBAB2,1BC844,1BC857,1BC868,1BC87A,1BCB9B,1BCBED,1BCC5C

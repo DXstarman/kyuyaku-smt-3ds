@@ -1,0 +1,6 @@
+# Game-specific facts the recompiler cannot infer.
+tasks    008203      # 4 banks, 4 data banks, 4 status bytes, 4 entry addresses, 4 stacks
+preserve 0082AA      # yield: saves the task and resumes it later with the same register widths
+preserve 00829F      # yield and skip the remaining tasks this frame
+entry    029837 0    # idle task, stored into the task table by $02981B
+entry    00B2E5 0    # main loop, re-entered with 16-bit A after some events
