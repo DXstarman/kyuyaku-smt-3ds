@@ -1,0 +1,20 @@
+# Everything made from the games. Never commit any of it.
+/build/
+/generated/
+/sdcard/
+/roms/*
+!/roms/PUT YOUR ROMS HERE.txt
+/runtime/*.*
+*.sfc
+*.smc
+*.gba
+*.srm
+*.sav
+*.st
+*.3dsx
+*.elf
+*.smdh
+*.bin
+*.snd
+*.wav
+*.log
