@@ -1,5 +1,6 @@
 # Kyūyaku Shin Megami Tensei for the Nintendo 3DS
 
+DISCLAIMER!!! This Project was created with Caulde AI!!!
 *Shin Megami Tensei* and *Shin Megami Tensei II* (Super Famicom) in one native 3DS app, in English. Beat the first game and it leads straight into the second, like *Kyūyaku Megami Tensei* did for the first two.
 
 > **No game is included.** You build the app on your own PC from ROM dumps you made yourself. This is a free fan project, not connected to or approved by ATLUS, SEGA or Nintendo.
