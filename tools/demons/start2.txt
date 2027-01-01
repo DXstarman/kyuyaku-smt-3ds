@@ -1,0 +1,62 @@
+split 0
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+run 200
+tap 1000 6 40
+tap 0080 6 40
+enc 2
+line 0
+go 0E 05 6000
+run 40
+run 200
+tap 0100 6 30
+tap 0080 4 200
+tap 0080 4 200
+tap 0080 4 200
+tap 0080 4 400
+dadd 20
+dadd 21
+run 30
